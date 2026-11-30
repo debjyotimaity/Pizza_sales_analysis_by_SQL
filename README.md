@@ -91,13 +91,13 @@ The project uses four relational tables:
 Pizza-Sales-SQL-Analysis/
 │
 ├── Dataset/
-│   └── pizza_sales.csv
+│   └── order_details.csv
+│   └── orders.csv
+│   └── pizza_types.csv
+│   └── pizzas.csv
 │
 ├── SQL/
 │   └── Pizza_Sales_Queries.sql
-│
-├── Dashboard/
-│   └── Pizza_Sales_Dashboard.png
 │
 └── README.md
 ```
