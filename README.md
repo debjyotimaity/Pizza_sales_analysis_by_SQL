@@ -103,11 +103,4 @@ Pizza-Sales-SQL-Analysis/
 └── README.md
 ```
 
-## 👨‍💻 Author
-**Aspiring Data Analyst**
 
-Skills: SQL | MySQL | Data Analysis | Business Intelligence
-
----
-
-⭐ If you find this project useful, feel free to explore the repository!
