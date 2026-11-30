@@ -6,9 +6,8 @@ This project focuses on analyzing pizza sales data using **MySQL** to identify s
 The objective is to extract meaningful business insights from raw sales data by writing SQL queries and performing data analysis.
 
 ## 🛠️ Tools & Technologies
-- MySQL
 - MySQL Workbench
-- SQL
+- EXCEL
 
 ## 📂 Dataset Tables
 The project uses four relational tables:
